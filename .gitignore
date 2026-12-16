@@ -1,0 +1,28 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Local settings, signing files and credentials
+.env
+.env.*
+*.xcconfig.local
+*.local.xcconfig
+*.p12
+*.p8
+*.pem
+*.key
+*.provisionprofile
+*.mobileprovision
+
+# Meeting data and diagnostics, including custom output folders
+Meeting Transcriber/
+meeting.json
+summary.md
+transcript.md
+*.m4a
+profiles.json
+places.json
+schedules.json
+*.log

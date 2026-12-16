@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Meeting Transcriber records your microphone during calls so it can transcribe what you say.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Meeting Transcriber records the sound of Zoom, Teams and other call apps so it can transcribe the other participants.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Meeting Transcriber reads your calendar to recognise which meeting you are in (title, link, attendees).</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Meeting Transcriber reads your calendar to recognise which meeting you are in (title, link, attendees).</string>
+	<key>NSLocationUsageDescription</key>
+	<string>Meeting Transcriber checks your location so scheduled recordings only trigger when you are at a saved place such as your office.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Meeting Transcriber checks your location so scheduled recordings only trigger when you are at a saved place such as your office.</string>
+</dict>
+</plist>
